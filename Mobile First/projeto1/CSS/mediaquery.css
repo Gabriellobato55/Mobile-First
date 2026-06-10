@@ -1,0 +1,59 @@
+@charset "UTF-8";
+
+/*Todas as demais Medias*/
+
+/*Typical Devices Breakpoints
+----------------------------------
+Pequenas telas: Até 600 pixels
+Celular: 600-768 pixels
+Tablet: 768-992 pixels
+Desktop: 992-1200 pixels
+Grandes Telas: acima de 1200 pixels
+-----------------------------------
+*/
+
+/*IMPRESSÃO*/
+
+
+
+
+/*TABLET*/
+@media screen and (min-width:769px) and (max-width:992px){
+    body{
+        background-image: url(../imagens/back-tablet.jpg);
+    }
+    img#pc{display: none;}
+    img#phone{display: none;}
+    img#print{display: none;}
+    img#tablet{display: block;}
+    img#tv{display: none;}
+
+}
+
+
+/*DESKTOP*/
+@media screen and (min-width:993px) and (max-width:1200px){
+    body{
+        background-image: url(../imagens/back-pc.jpg);
+    }
+    img#pc{display: block;}
+    img#phone{display: none;}
+    img#print{display: none;}
+    img#tablet{display: none;}
+    img#tv{display: none;}
+
+}
+
+
+/*GRANDES TELAS*/
+@media screen and (min-width:1201px) {
+    body{
+        background-image: url(../imagens/back-tv.jpg);
+    }    
+        img#pc{display: none;}
+        img#phone{display: none;}
+        img#print{display: none;}
+        img#tablet{display: none;}
+        img#tv{display: block;}
+    
+}
